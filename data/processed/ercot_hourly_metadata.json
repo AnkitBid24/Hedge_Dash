@@ -1,0 +1,48 @@
+{
+  "dataset_name": "ercot_hourly_prices",
+  "status": "ready",
+  "nodes": [
+    "Houston",
+    "North",
+    "South",
+    "West"
+  ],
+  "date_range": {
+    "start": "2023-01-01 00:00:00",
+    "end": "2026-03-08 23:00:00"
+  },
+  "rows": 111648,
+  "sources": {
+    "dam": {
+      "report_type_id": 13060,
+      "doclookup_ids": {
+        "2023": 969803138,
+        "2024": 1065468714,
+        "2025": 1177667469,
+        "2026": 1201495017
+      },
+      "current_doclookup_ids": {
+        "2026-03-08": 1201215628
+      }
+    },
+    "rt": {
+      "report_type_id": 13061,
+      "doclookup_ids": {
+        "2023": 969805139,
+        "2024": 1065471230,
+        "2025": 1177737535,
+        "2026": 1201575483
+      },
+      "current_doclookup_ids": {
+        "2026-03-08": 1201722197
+      }
+    }
+  },
+  "notes": [
+    "DAM prices come from ERCOT Historical DAM Load Zone and Hub Prices.",
+    "RT prices come from ERCOT Historical RTM Load Zone and Hub Prices.",
+    "RT settlement-point data is filtered to Settlement Point Type LZ and averaged from 15-minute intervals to hourly values.",
+    "Hourly timestamps use local market hours.",
+    "DST duplicate local hours are averaged and DST spring gaps are filled by time interpolation to create a continuous hourly series."
+  ]
+}

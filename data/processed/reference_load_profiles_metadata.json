@@ -1,0 +1,30 @@
+{
+  "dataset_name": "reference_load_profiles",
+  "status": "ready",
+  "profiles": [
+    "data_center",
+    "flat",
+    "large_hospital",
+    "large_hotel",
+    "large_office",
+    "warehouse"
+  ],
+  "source_datasets": [
+    {
+      "name": "DOE Commercial Reference Buildings - Houston",
+      "url": "https://data.openei.org/files/515/houstoncom.csv"
+    },
+    {
+      "name": "NREL RSF Measured Data 2011",
+      "url": "https://data.openei.org/files/358/rsfmeasureddata2011.csv"
+    }
+  ],
+  "notes": [
+    "Commercial profiles use the Houston TX reference-building dataset.",
+    "Commercial half-hourly series are resampled to hourly and averaged into a canonical 8760-hour profile.",
+    "The data center profile uses the NREL RSF Total Data Center hourly series.",
+    "All profiles are normalized so each profile's hourly fractions sum to 1.0.",
+    "A flat synthetic baseline profile is included for comparison."
+  ],
+  "rows": 52560
+}
